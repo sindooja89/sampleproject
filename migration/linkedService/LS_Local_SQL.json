@@ -1,0 +1,21 @@
+{
+	"name": "LS_Local_SQL",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "localhost",
+			"database": "DataWarehouse",
+			"encrypt": "mandatory",
+			"trustServerCertificate": true,
+			"authenticationType": "SQL",
+			"userName": "adf_reader",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI0MzkyZjJhZi0wNzJmLTRiZTktYjYzZi0zOGE5OGYxN2I4ZTciLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "IR-LocalSQLServer",
+			"type": "IntegrationRuntimeReference"
+		},
+		"annotations": []
+	}
+}

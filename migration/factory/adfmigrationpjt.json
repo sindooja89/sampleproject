@@ -1,0 +1,16 @@
+{
+	"name": "adfmigrationpjt",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "7c2dcf2c-e8dd-430d-aa65-705dd670c93a",
+		"tenantId": "117bb6ee-5919-4ac8-a5c8-1178b0d83751"
+	}
+}

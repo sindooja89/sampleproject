@@ -1,0 +1,6 @@
+{
+	"name": "IR-LocalSQLServer",
+	"properties": {
+		"type": "SelfHosted"
+	}
+}
