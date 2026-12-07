@@ -1,0 +1,63 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfmigrationpjt"
+		},
+		"AzureDataLakeStorage1_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage2_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage3_accountKey": {
+			"value": ""
+		},
+		"LS_Azure_SQL_password": {
+			"value": ""
+		},
+		"LS_Azure_SQL1_accountKey": {
+			"value": ""
+		},
+		"LS_Local_SQL_password": {
+			"value": ""
+		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"value": "https://sasampleexceloutput002.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage2_properties_typeProperties_url": {
+			"value": "https://samigrationoutput.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage3_properties_typeProperties_url": {
+			"value": "https://samigrationoutput.dfs.core.windows.net/"
+		},
+		"LS_Azure_SQL_properties_typeProperties_server": {
+			"value": "sql-retail-project-2026.database.windows.net"
+		},
+		"LS_Azure_SQL_properties_typeProperties_database": {
+			"value": "DataWarehouse"
+		},
+		"LS_Azure_SQL_properties_typeProperties_userName": {
+			"value": "adf_reader"
+		},
+		"LS_Azure_SQL1_properties_typeProperties_url": {
+			"value": "https://samigrationoutput.dfs.core.windows.net/"
+		},
+		"LS_Local_SQL_properties_typeProperties_server": {
+			"value": "localhost"
+		},
+		"LS_Local_SQL_properties_typeProperties_database": {
+			"value": "DataWarehouse"
+		},
+		"LS_Local_SQL_properties_typeProperties_userName": {
+			"value": "adf_reader"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
